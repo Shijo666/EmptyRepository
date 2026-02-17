@@ -1,1 +1,2 @@
 Hello. Welcome to the tutorial of pushing a local repo to an empty repo in GitHub.
+This commit is made from a different branch named first copy.
